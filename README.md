@@ -3,7 +3,7 @@
 ## 1. Sobre o Projeto
 - **Nome do Site:** Cuidare - Um novo lar com amor
 - **Tema e Objetivo:** Site sobre adoção responsável de cães e gatos resgatados, com dicas de cuidados e formulário para quem quer adotar.
-- **Grupo:** Aparecida, Kamile e Williams.
+- **Grupo:** Aparecida Soares de Araújo, Kamile Candice Lins Maia Bezerra e Williams Silva Alves.
 
 ## 2. Páginas e Arquivos
 - `index.html`: Página inicial com apresentação do site, atalhos para as outras páginas, painel que muda de cor e perguntas frequentes (FAQ).
